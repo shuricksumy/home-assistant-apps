@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.0@sha256:126144576d12ebb4482d79095dd04065d506a51e35059237d01d6ce76991575b
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.1@sha256:77bd98ec1300ff6f23ddd35856b57bcc99d692c66a9200456cc5dbf3c46ce944
 FROM ${BUILD_FROM}
 
 RUN apk add --no-cache \
